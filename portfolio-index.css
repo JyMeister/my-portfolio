@@ -233,9 +233,9 @@ body.dark-mode #darkModeToggle {
         margin: 5% 5%;
     }
     ul {
-        flex-direction: column;
+        
         margin: 20px 0;
-        font-size: 20px;
+        font-size: 10px;
         align-items: center;
     }
 
@@ -251,6 +251,11 @@ body.dark-mode #darkModeToggle {
     }
     .fadeimg {
         width: 50%;
+    }
+    li {
+        font-size: 10px;
+        text-align: center;
+        margin: 1px 0;
     }
     
 
@@ -280,9 +285,6 @@ body.dark-mode #darkModeToggle {
         margin: 1vh 10vh 1vh 10vh;
     }
 }
-
-
-
 
 
 
