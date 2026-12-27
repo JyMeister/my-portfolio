@@ -43,17 +43,15 @@
   display: flex;
   justify-content: center;
   list-style: none;
-  padding: 0;
+  padding-top: 1rem;
+  padding-left: 0;
 }
 
-#nav ul li {
-  margin-left: 1rem; /* space-x-4 only applies margin between items */
-}
+
 
 #nav li {
   font-size: 1.25rem;
   line-height: 1.75rem;
-  list-style: none;
 }
 
 a {
@@ -251,7 +249,7 @@ button[type="submit"]:hover::before {
 
 
 
-@media (max-width: 1258px) {
+@media (max-width: 1660px) {
 
   .custom-body {
     margin: 1rem 4vw;
@@ -355,8 +353,25 @@ button[type="submit"]:hover::before {
     margin-bottom: 1.5rem;
   }
 
+  #nav ul {
+    gap: 0.5rem;
+    margin: 1rem 0;
+    
+  }
+
   #nav li {
-    font-size: 1rem;
+    font-size: 10px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+  }
+
+  a {
+    padding: 0 8px 0 8px;
+  }
+
+  a:hover {
+    padding: 0 8px 0 8px;
   }
 
   #skills-list ul,

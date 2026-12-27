@@ -157,7 +157,7 @@ li {
 
 h1 {
     text-align: center;
-    padding-top: 25px;
+    
 }
 
 
@@ -227,42 +227,44 @@ body.dark-mode #darkModeToggle {
 
 
 
-/* Phone Screen */
+/* ---------- PHONE (768px and below) ---------- */
 @media (max-width: 768px) {
     .intro {
         margin: 5% 5%;
     }
-    ul {
-        
-        margin: 20px 0;
-        font-size: 10px;
-        align-items: center;
-    }
 
-    .custom-body {
-        margin: 1vh 5vh 1vh 5vh;
-    }
-
-    h1 {
-        font-size: 30px;
-    }
     #typing-title {
-        font-size: 30px;
+        font-size: 25px;
     }
     .fadeimg {
-        width: 50%;
+        width: 30%;
     }
-    li {
+  
+
+     #nav ul {
+    gap: 0.5rem;
+    margin: 1rem 0;
+    }
+
+    #nav li {
         font-size: 10px;
-        text-align: center;
-        margin: 1px 0;
+        align-items: center;
+        display: flex;
+        justify-content: center;
     }
-    
+
+    a {
+        padding: 0 8px 0 8px;
+    }
+
+    a:hover {
+        padding: 0 8px 0 8px;
+    }
 
 }
 
 /* Tablet Screen */
-@media (min-width: 769px) and (max-width: 1258px) {
+@media (max-width: 1500px) {
     .intro {
         margin: 5% 5%;
     }
@@ -271,9 +273,7 @@ body.dark-mode #darkModeToggle {
         font-size: 20px;
         align-items: center;
     }
-    h1 {
-        font-size: 30px;
-    }
+
     #typing-title {
         font-size: 30px;
     }
@@ -282,8 +282,9 @@ body.dark-mode #darkModeToggle {
     }
 
     .custom-body {
-        margin: 1vh 10vh 1vh 10vh;
+        margin: 1vh
     }
+    
 }
 
 
