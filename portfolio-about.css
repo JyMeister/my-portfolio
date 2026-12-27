@@ -53,8 +53,9 @@
   font-size: 1.25rem;
   line-height: 1.75rem;
   list-style: none;
-  
+  margin: 0.5rem;
 }
+
 
 a {
   position: relative; /* needed so the ::before pseudo-element can be positioned inside it */
@@ -323,7 +324,7 @@ body.dark-mode #darkModeToggle {
 
 
 
-@media (max-width: 1660px) {
+@media (max-width: 1669px) {
 
   .custom-body {
     margin: 1rem 4vw;

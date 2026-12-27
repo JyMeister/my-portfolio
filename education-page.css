@@ -52,6 +52,7 @@
 #nav li {
   font-size: 1.25rem;
   line-height: 1.75rem;
+  margin: 0.5rem;
 }
 
 a {
@@ -207,7 +208,7 @@ hr {
 
 
 
-@media (max-width: 1660px) {
+@media (max-width: 1669px) {
 
   .custom-body {
     margin: 1rem 4vw;

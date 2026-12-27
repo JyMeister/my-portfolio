@@ -52,6 +52,7 @@
 #nav li {
   font-size: 1.25rem;
   line-height: 1.75rem;
+  margin: 0.5rem;
 }
 
 a {
@@ -111,7 +112,7 @@ body {
   border-width: 10px;
   border-color: #ffffff;
   border-radius: 20px;
-  padding: 0 0 4vh 0;
+  padding-bottom: 1.5vh;
 }
 
 /* h2 headings */
@@ -249,17 +250,14 @@ button[type="submit"]:hover::before {
 
 
 
-@media (max-width: 1660px) {
+@media (max-width: 1669px) {
 
   .custom-body {
     margin: 1rem 4vw;
   }
 
   /* min-width: 100vh made these boxes wider than the screen */
-  #about-me,
-  #skills-list,
-  #work-values,
-  #fun-facts,
+ 
   #lets-connect {
     width: 92%;
     min-width: 0;
@@ -268,16 +266,7 @@ button[type="submit"]:hover::before {
     margin-right: auto;
   }
 
-  #skills-list,
-  #work-values,
-  #fun-facts {
-    font-size: 16px;
-  }
 
-  #skills-list li,
-  #fun-facts li {
-    font-size: 15px;
-  }
 
   /* Keep the decorative dividers on one line */
   .nav-line p,
@@ -302,34 +291,7 @@ button[type="submit"]:hover::before {
     padding: 0;
   }
 
-  /* Education: online cards wrap instead of squeezing */
-  .online {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 1.5rem;
-    padding: 0 4%;
-  }
-
-  #udemy-certificates,
-  #free-code-camp,
-  #launch-code {
-    flex: 1 1 240px;
-    max-width: 340px;
-    max-height: none;
-    margin: 0;
-  }
-
-  /* Projects: bigger screenshots, link underneath */
-  .project-items img {
-    max-width: 45%;
-    height: auto;
-    margin: 0.5rem;
-  }
-
-  .project-items a {
-    display: table;
-    margin: 1rem auto 0;
-  }
+ 
 }
 
 /* ---------- PHONE (768px and below) ---------- */
@@ -374,77 +336,15 @@ button[type="submit"]:hover::before {
     padding: 0 8px 0 8px;
   }
 
-  #skills-list ul,
-  #fun-facts ul {
-    columns: 2;
-  }
-
-  #skills-list li,
-  #fun-facts li {
-    font-size: 13px;
-    margin: 0 0 10px;
-  }
-
-  #about-me,
-  #lets-connect {
-    font-size: 15px;
-  }
-
-  #about-me {
-    padding-left: 5%;
-    padding-right: 5%;
-  }
-
-  #about-me p,
-  #work-values p {
-    font-size: 15px;
-    line-height: 1.6;
-  }
-
   /* 16px stops iPhones from zooming in when a field is tapped */
   #contactForm input,
   #contactForm textarea {
-    font-size: 16px;
-  }
-
-  /* Education: one card per row */
-  .online {
-    flex-direction: column;
-    align-items: center;
-  }
-
-  #udemy-certificates,
-  #free-code-camp,
-  #launch-code {
-    flex: none;
-    width: 100%;
-    max-width: 500px;
-  }
-
-  .project-items img {
-    display: block;
-    max-width: 90%;
-    margin: 0 auto 1rem;
-  }
-
-  /* Home page */
-  .header {
-    padding-top: 2.5rem; /* room for the Dark Mode button */
-  }
-
-  #typing-title {
-    font-size: 26px;
-  }
-
-  .intro {
-    font-size: 16px;
-  }
-
-  #darkModeToggle {
-    top: 0.5rem;
-    right: 0.5rem;
     font-size: 12px;
-    padding: 0.4rem 0.7rem;
-    z-index: 10;
+    text-align: center;
   }
+
+  .center-wrapper {
+    font-size: 16px;
+  }
+
 }

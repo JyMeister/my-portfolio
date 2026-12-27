@@ -134,8 +134,8 @@ ul {
 }
 
 li {
-    margin: 5px;
-    padding: 10px;
+    margin: 0;
+    padding: 5px;
 }
 
 
@@ -209,7 +209,7 @@ body.dark-mode #darkModeToggle {
     display: block;
     margin: auto;
     max-width: 500px;
-    padding: 20px; 
+    padding: 10px; 
     border-radius: 250px;
     box-shadow: var(--shadow);
     background-color: var(--bg);
@@ -227,7 +227,7 @@ body.dark-mode #darkModeToggle {
 
 
 
-/* ---------- PHONE (768px and below) ---------- */
+
 @media (max-width: 768px) {
     .intro {
         margin: 5% 5%;
@@ -236,42 +236,25 @@ body.dark-mode #darkModeToggle {
     #typing-title {
         font-size: 25px;
     }
-    .fadeimg {
-        width: 30%;
-    }
+  
   
 
-     #nav ul {
-    gap: 0.5rem;
-    margin: 1rem 0;
-    }
+     
 
-    #nav li {
-        font-size: 10px;
-        align-items: center;
-        display: flex;
-        justify-content: center;
-    }
-
-    a {
-        padding: 0 8px 0 8px;
-    }
-
-    a:hover {
-        padding: 0 8px 0 8px;
-    }
+   
 
 }
 
-/* Tablet Screen */
-@media (max-width: 1500px) {
-    .intro {
-        margin: 5% 5%;
+/* ---------- PHONE (768px and below) ---------- */
+@media (max-width: 768px) {
+    #typing-message {
+        font-size: 20px;
     }
     ul {
-        margin: 20px 0;
+        margin: 0;
         font-size: 20px;
         align-items: center;
+        padding: 0;
     }
 
     #typing-title {
@@ -279,12 +262,26 @@ body.dark-mode #darkModeToggle {
     }
     .fadeimg {
         width: 30%;
+        padding: 10px;
     }
 
     .custom-body {
         margin: 1vh
     }
-    
+
+    li {
+        font-size: 10px;
+        align-items: center;
+        display: flex;
+        justify-content: center;
+    }
+     a {
+        padding: 0 8px 0 8px;
+    }
+
+    a:hover {
+        padding: 0 8px 0 8px;
+    }
 }
 
 
