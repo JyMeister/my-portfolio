@@ -43,17 +43,14 @@
   display: flex;
   justify-content: center;
   list-style: none;
-  padding: 0;
+  padding-top: 1rem;
 }
 
-#nav ul li {
-  margin-left: 1rem; /* space-x-4 only applies margin between items */
-}
+
 
 #nav li {
   font-size: 1.25rem;
   line-height: 1.75rem;
-  list-style: none;
 }
 
 a {
@@ -235,7 +232,7 @@ body.dark-mode #darkModeToggle {
 
 
 
-@media (max-width: 1258px) {
+@media (max-width: 1660px) {
 
   .custom-body {
     margin: 1rem 4vw;
@@ -275,7 +272,7 @@ body.dark-mode #darkModeToggle {
     margin-right: 0;
   }
 
-  /* Navigation: a row that wraps when it runs out of room */
+  /* Navigation */
   #nav ul {
     flex-direction: row;
     flex-wrap: wrap;
@@ -286,23 +283,6 @@ body.dark-mode #darkModeToggle {
   #nav ul li {
     margin: 0;
     padding: 0;
-  }
-
-  /* Education: online cards wrap instead of squeezing */
-  .online {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 1.5rem;
-    padding: 0 4%;
-  }
-
-  #udemy-certificates,
-  #free-code-camp,
-  #launch-code {
-    flex: 1 1 240px;
-    max-width: 340px;
-    max-height: none;
-    margin: 0;
   }
 
   /* Projects: bigger screenshots, link underneath */
@@ -339,8 +319,25 @@ body.dark-mode #darkModeToggle {
     margin-bottom: 1.5rem;
   }
 
+  #nav ul {
+    gap: 0.5rem;
+    margin: 1rem 0;
+    
+  }
+
   #nav li {
-    font-size: 1rem;
+    font-size: 10px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+  }
+
+  a {
+    padding: 0 8px 0 8px;
+  }
+
+  a:hover {
+    padding: 0 8px 0 8px;
   }
 
   #skills-list ul,

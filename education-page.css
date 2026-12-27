@@ -43,7 +43,7 @@
   display: flex;
   justify-content: center;
   list-style: none;
-  padding: 0;
+  padding-top: 1rem;
 }
 
 #nav ul li {
@@ -209,7 +209,7 @@ hr {
 
 
 
-@media (max-width: 1258px) {
+@media (max-width: 1660px) {
 
   .custom-body {
     margin: 1rem 4vw;
