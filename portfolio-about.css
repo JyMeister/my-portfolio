@@ -107,6 +107,7 @@ body {
 }
 
 
+
 /* header wrapper section*/
 .custom-body {
   align-content: center;
@@ -138,12 +139,15 @@ h2 {
   line-height: 2.25rem;
   font-weight: 600;
   margin-bottom: 1rem;
-  padding-top: 0.875rem;
+  
   text-align: center;
   font-family: "Quintessential", serif;
   font-style: normal;
 }
 
+#about-me h2 {
+  padding-top: 2rem;
+}
 
 
 
@@ -196,10 +200,10 @@ ul {
 }
 
 .center-wrapper {
-  padding-left: 5%;
-  padding-right: 5%;
-  padding-top: 5%;
-  padding-bottom: 5%;
+  padding-left: 2rem;
+  padding-right: 2rem;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
   text-align: center;
 }
 
@@ -345,8 +349,7 @@ body.dark-mode #darkModeToggle {
     font-size: 16px;
   }
 
-  #skills-list li,
-  #prices li {
+  #skills-list li {
     font-size: 15px;
   }
 
