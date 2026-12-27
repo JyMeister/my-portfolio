@@ -132,7 +132,7 @@ h2 {
 #about-me h2,
 #skills-list h2,
 #work-values h2,
-#fun-facts h2,
+#prices h2,
 #lets-connect h2 {
   font-size: 1.875rem;
   line-height: 2.25rem;
@@ -154,14 +154,14 @@ ul {
     margin-left: 0;
 }
 
-#skills-list ul, #fun-facts ul {
+#skills-list ul, #prices ul {
   margin-top: 20px;
 }
 
 
 #skills-list,
 #work-values,
-#fun-facts
+#prices
  {
   background-color: var(--bg);
   max-width: 56vh;
@@ -210,7 +210,7 @@ ul {
 }
 
 
-#skills-list li, #fun-facts li {
+#skills-list li, #prices li {
     margin-bottom: 1.67vh;
     margin-left: 1.11vh;
     margin-right: 1.11vh;
@@ -222,7 +222,7 @@ ul {
     break-inside: avoid; /* Prevents items from breaking across columns */
 }
 
-#skills-list, #fun-facts {
+#skills-list, #prices {
     background: var(--bg);
     max-width: 500px;
     min-width: 200px;
@@ -257,6 +257,21 @@ ul {
 
 hr {
   box-shadow: var(--text-shadow);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background-color: var(--bg);
+  box-shadow: var(--shadow);
+}
+
+.prices th, .prices td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+
 }
 
 
@@ -315,7 +330,7 @@ body.dark-mode #darkModeToggle {
   #about-me,
   #skills-list,
   #work-values,
-  #fun-facts,
+  #prices,
   #lets-connect {
     width: 92%;
     min-width: 0;
@@ -326,12 +341,12 @@ body.dark-mode #darkModeToggle {
 
   #skills-list,
   #work-values,
-  #fun-facts {
+  #prices {
     font-size: 16px;
   }
 
   #skills-list li,
-  #fun-facts li {
+  #prices li {
     font-size: 15px;
   }
 
@@ -414,12 +429,12 @@ body.dark-mode #darkModeToggle {
   }
 
   #skills-list ul,
-  #fun-facts ul {
+  #prices ul {
     columns: 2;
   }
 
   #skills-list li,
-  #fun-facts li {
+  #prices li {
     font-size: 13px;
     margin: 0 0 10px;
   }
